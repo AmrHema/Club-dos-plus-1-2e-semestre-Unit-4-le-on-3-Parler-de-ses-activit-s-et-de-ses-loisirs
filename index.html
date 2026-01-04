@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRAVO! en français - تعلم الفرنسية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&family=Fredoka+One&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #e67e22;
+            --masculin-color: #3498db;
+            --feminin-color: #e91e63;
+            --sport-color: #27ae60;
+            --verb-color: #8e44ad;
+            --other-color: #2c3e50;
+            --bg-color: #f4f7f6;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #d35400, var(--primary-color));
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-family: 'Fredoka One', cursive;
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        .section-title {
+            background: #fff;
+            padding: 10px 20px;
+            border-right: 5px solid var(--primary-color);
+            margin: 30px 0 15px 0;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .section-title h2 {
+            margin: 0;
+            font-size: 1.4rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 15px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 1px solid #eee;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 100px;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .card .fr {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #222;
+            margin-bottom: 8px;
+            direction: ltr;
+        }
+
+        .card .ar {
+            font-size: 1rem;
+            color: #666;
+        }
+
+        /* Colors for different categories */
+        .masculin-card { border-bottom: 4px solid var(--masculin-color); }
+        .feminin-card { border-bottom: 4px solid var(--feminin-color); }
+        .sport-card { border-bottom: 4px solid var(--sport-color); }
+        .verb-card { border-bottom: 4px solid var(--verb-color); }
+        .other-card { border-bottom: 4px solid var(--other-color); }
+
+        .card:active { transform: scale(0.95); }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            .grid { grid-template-columns: repeat(2, 1fr); }
+            header h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>BRAVO! en français</h1>
+    <p>Club @dos plus 1 - 2e semestre -Unité 4 -leçon 3 Parler de ses activités et de ses loisirs</p>
+</header>
+
+<div class="container" id="main-content">
+    </div>
+
+<footer>
+    &copy; 2026 BRAVO! en français - تعليم اللغة الفرنسية للعرب
+</footer>
+
+<script>
+    const vocabulary = [
+        {
+            title: "Noms masculins - أسماء مذكرة",
+            colorClass: "masculin-card",
+            words: [
+                {fr: "un parc", ar: "متنزه عام"}, {fr: "un café", ar: "مقاهي / كافيه"},
+                {fr: "un zoo", ar: "حديقة حيوان"}, {fr: "un supermarché", ar: "سوبر ماركت"},
+                {fr: "un travail", ar: "عمل"}, {fr: "un chat", ar: "شات (دردشة)"},
+                {fr: "le sport", ar: "الرياضة"}, {fr: "un ballon", ar: "كرة كبيرة"},
+                {fr: "le loisir", ar: "وقت الفراغ"}, {fr: "des loisirs", ar: "هوايات"},
+                {fr: "des jeux vidéo", ar: "ألعاب الفيديو"}
+            ]
+        },
+        {
+            title: "Noms féminins - أسماء مؤنثة",
+            colorClass: "feminin-card",
+            words: [
+                {fr: "une activité", ar: "نشاط"}, {fr: "une profession", ar: "مهنة"},
+                {fr: "une chanson", ar: "أغنية"}, {fr: "une boulangerie", ar: "مخبز"},
+                {fr: "une épicerie", ar: "محل بقالة"}, {fr: "une salle de sport", ar: "صالة ألعاب رياضية"},
+                {fr: "une station de ski", ar: "مركز تزلج على الجليد"}, {fr: "la montagne", ar: "الجبل"},
+                {fr: "la campagne", ar: "الريف"}, {fr: "une bibliothèque municipale", ar: "مكتبة (محلية/بلدية)"},
+                {fr: "une pharmacie", ar: "صيدلية"}, {fr: "une patinoire", ar: "ساحة تزلج"},
+                {fr: "la mer", ar: "البحر"}, {fr: "une balle", ar: "كرة صغيرة"},
+                {fr: "une course", ar: "سباق"}
+            ]
+        },
+        {
+            title: "Les sports - الألعاب الرياضية",
+            colorClass: "sport-card",
+            words: [
+                {fr: "le tennis", ar: "التنس"}, {fr: "le cyclisme", ar: "رياضة ركوب الدراجات"},
+                {fr: "le karaté", ar: "الكاراتيه"}, {fr: "le football", ar: "كرة القدم"},
+                {fr: "le basket", ar: "كرة السلة"}, {fr: "le ski", ar: "التزلج على الجليد (زلاجات)"},
+                {fr: "le patin à glace", ar: "التزلج على الجليد (أحذية)"}, {fr: "le skate", ar: "التزلج على لوح"},
+                {fr: "la natation", ar: "السباحة"}, {fr: "la gymnastique", ar: "الجمباز"},
+                {fr: "l'équitation", ar: "الفروسية"}, {fr: "le judo", ar: "الجودو"}
+            ]
+        },
+        {
+            title: "Verbes - أفعال",
+            colorClass: "verb-card",
+            words: [
+                {fr: "passer", ar: "يقضي"}, {fr: "nager", ar: "يعوم"},
+                {fr: "rentrer", ar: "يعود"}, {fr: "réserver", ar: "يحجز"},
+                {fr: "installer", ar: "يضع / يثبت"}, {fr: "trouver", ar: "يجد"},
+                {fr: "préparer", ar: "يعد / يجهز"}, {fr: "organiser", ar: "ينظم / يجهز"},
+                {fr: "pratiquer", ar: "يمارس"}, {fr: "faire", ar: "يفعل / يمارس"},
+                {fr: "jouer", ar: "يلعب"}
+            ]
+        },
+        {
+            title: "Adj., adv., prép. et expressions - صفات وظروف وتعبيرات",
+            colorClass: "other-card",
+            words: [
+                {fr: "devant", ar: "أمام"}, {fr: "en autobus", ar: "بالأتوبيس"},
+                {fr: "un film d'horreur", ar: "فيلم رعب"}, {fr: "un film de science-fiction", ar: "فيلم خيال علمي"},
+                {fr: "nécessaire", ar: "ضروري"}, {fr: "Alors!", ar: "إذاً!"},
+                {fr: "À demain", ar: "إلى الغد"}
+            ]
+        }
+    ];
+
+    const mainContent = document.getElementById('main-content');
+
+    vocabulary.forEach(section => {
+        const sectionEl = document.createElement('section');
+        
+        sectionEl.innerHTML = `
+            <div class="section-title">
+                <h2>${section.title}</h2>
+            </div>
+            <div class="grid">
+                ${section.words.map(word => `
+                    <div class="card ${section.colorClass}" onclick="speak('${word.fr}')">
+                        <div class="fr">${word.fr}</div>
+                        <div class="ar">${word.ar}</div>
+                    </div>
+                `).join('')}
+            </div>
+        `;
+        mainContent.appendChild(sectionEl);
+    });
+
+    function speak(text) {
+        // Cancel any ongoing speech
+        window.speechSynthesis.cancel();
+        
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'fr-FR';
+        utterance.rate = 0.9; // Slower for learning
+        window.speechSynthesis.speak(utterance);
+    }
+</script>
+
+</body>
+</html>
